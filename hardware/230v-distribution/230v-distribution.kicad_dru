@@ -1,0 +1,9 @@
+(version 1)
+(rule "mains clearance"
+  (condition "A.Net != B.Net && A.Type != 'Hole' && B.Type != 'Hole'")
+  (constraint clearance (min 2.3mm)))
+(rule "mains creepage"
+  (condition "A.Net != B.Net")
+  (constraint creepage (min 2.5mm)))
+(rule "copper to slots/edge"
+  (constraint edge_clearance (min 0.5mm)))

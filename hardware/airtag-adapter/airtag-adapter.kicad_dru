@@ -1,0 +1,3 @@
+(version 1)
+(rule "low voltage clearance"
+  (constraint clearance (min 0.3mm)))

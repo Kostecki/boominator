@@ -1,0 +1,17 @@
+# KiCad
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
+_autosave-*
+\#auto_saved_files\#
+.mcp-backups/
+.history/
+
+# Order files, built by scripts/fab.sh
+fab/
+
+# Private: original photos (with GPS), fit tests, old exports
+planning/
+
+.DS_Store
