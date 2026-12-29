@@ -1,6 +1,8 @@
 # Boominator — Build Sheet (2026 rebuild)
 
-*Updated 2026-12-28.*
+*Updated 2026-12-30.*
+
+**Status:** the new boards are mounted in the box and confirmed working. LED Switch Board V4 is the latest design and replaces the V3 board, which was built and tested first.
 
 This rebuild makes four changes:
 - **Power switching:** the relay-based power switching is replaced by a diode-OR, with an ideal diode on the battery side.
@@ -12,10 +14,9 @@ This rebuild makes four changes:
 There are five new boards. The Arylic LED Switch Board and the Charger LED board stay as they are.
 
 ```
-easyeda/                        original EasyEDA exports (last designed versions, for reference;
+easyeda/                        original EasyEDA exports of the old boards (last designed versions, for reference;
                                 230V Distribution V3, LED Switch Board V3 and Power Switching V11
-                                were never manufactured: the box has 230V V2, LED Switch V2 and Power Switching V10;
-                                AirTag External Battery Adapter V1 is the one installed)
+                                were never manufactured)
 hardware/power-board/           Power Board V1        (replaces Power Switching + Charger Board)
 hardware/230v-distribution/     230V Distribution V3
 hardware/led-switch-external/   LED Switch Board V4   (hatch light board; V3 kept in hardware/archive/)
