@@ -62,7 +62,7 @@ prints/led-switch-bracket.stl   mount for LED Switch Board V4 (3× M3 heat-set i
 | **Fuse Board V4** | Solid copper on both layers, no copper near the mounting holes. Mounted at the battery + terminal, 10 A fuse. | The old fuse only protected the Power Switching side. Battery, charger and cables were unfused. |
 | **AirTag Battery Adapter V2** | Relay and AliExpress converter removed. Your TP4056 charger V2 module (plug-in) charges the 16340 from the 5 V at ~360 mA. The AirTag always runs from the cell through an MCP1700 3.3 V regulator (1.6 µA). Same outline, mounting holes, AirTag-holder holes and terminal positions. | The relay coil drew ~0.3 W the whole time the boombox was on (also on battery), and switching between 5 V and the cell gave the AirTag a short dropout. The off-the-shelf TP4056 module charged the small cell at 1 A, right at the 5 V regulator's limit. |
 | LED Switch Board (Arylic) | Unchanged | Pass-through only; nothing to improve. |
-| Charger LED board | Unchanged | Works as before (see §10). |
+| Charger LED board | Unchanged | Works as before; only lights on mains, since the charger only runs then. |
 
 Every terminal is in its original position and orientation, so existing wiring lands in the same places. The **Charger Board is retired**: its relay and connections now live on the Power Board.
 
@@ -282,19 +282,6 @@ Use a bench supply with a current limit if you have one (13 V / 0.5 A for "batte
    - Cell only, no 5 V: J2 reads 3.3 V (or the cell voltage once it's below ~3.4 V).
    - Add 5 V: the module's charge LED lights and the 5 V supply current is ~0.36 A with a part-charged cell (much less when it's nearly full).
    - Then connect the AirTag. It plays its start-up sound once and should never chirp again when the boombox is switched on or off.
-
----
-
-## 10. Still to check
-
-- **IEC inlet fuse:** currently **F10AL250** (fast, 10 A, glass), which is far too large and the wrong type. Replace it with a **T3.15A H 250V** (time-lag, ceramic/high breaking capacity, almost certainly 5×20 mm, check the old one). The whole 230 V side draws ~1.3 A. A 10 A fuse would let a fault cook the 230V board's 2 mm tracks and the inlet wiring before blowing, and a time-lag type is needed for the PSU's switch-on inrush.
-- **PSU voltage:** leave the LRS-100-24 at **24.0 V**. The amp's maximum is 26 V, and the LED board relay pulls in from ~22.3 V with the 12 V Zener (~23.4 V calculated with the 13 V 1N4743A; measured 22.2 V on the built board), so don't trim the PSU below 24 V.
-- **Charger LED board:**
-  - If the external charge LED is dim or dark, the charger's LED is probably wired common-anode, or you're tapping its anode. Try the bypass jumpers.
-  - It only lights on mains, since the charger only runs then.
-- **Arylic ring switch:** its LED must be rated for 3.3 V. Ones with built-in 12 V resistors won't light.
-- **Parts from marketplaces:** test the LM74700 setup on the bench (step 2) before building it into the box.
-- **Courtyard warnings:** KiCad reports a few overlapping part outlines (KiCad's generic 5.7 mm terminal outline vs. the real 4.1 mm KF127, the relay next to TB8). All were checked against the real part sizes and fit. These are the same spacings as the old boards.
 
 ---
 

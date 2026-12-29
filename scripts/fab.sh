@@ -30,7 +30,8 @@ done
 
 python3 - "${BOARDS[@]}" <<'PY'
 import json, sys
-# Part outlines that overlap on paper but were checked against the real parts (README, "Still to check")
+# Overlapping part outlines: KiCad's generic outlines are bigger than the real parts (e.g. 5.7 mm
+# terminals vs. the real 4.1 mm KF127). All were checked against the real part sizes and fit.
 ACCEPTED = {"courtyards_overlap", "npth_inside_courtyard"}
 bad = 0
 for n in sys.argv[1:]:
