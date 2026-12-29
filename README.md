@@ -2,7 +2,7 @@
 
 *Updated 2026-12-30.*
 
-**Status:** the new boards are mounted in the box and confirmed working. LED Switch Board V4 is the latest design and replaces the V3 board, which was built and tested first.
+**Status:** the new boards are mounted in the box and confirmed working. LED Switch Board V4 is ordered and will replace the V3 board.
 
 This rebuild makes four changes:
 - **Power switching:** the relay-based power switching is replaced by a diode-OR, with an ideal diode on the battery side.
